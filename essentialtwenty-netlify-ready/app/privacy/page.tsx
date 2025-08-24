@@ -1,0 +1,12 @@
+import Container from '@/components/Container'
+
+export default function Page(){
+  return (
+    <section className="py-16">
+      <Container>
+        <h1 className="text-3xl font-semibold">Privacy</h1>
+        <p className="text-black/70 mt-2">นโยบายความเป็นส่วนตัวของ EssentialTwenty</p>
+      </Container>
+    </section>
+  )
+}
